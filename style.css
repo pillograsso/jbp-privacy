@@ -1,0 +1,26 @@
+@font-face{font-family:"Big Shoulders";src:url("assets/fonts/BigShoulders-Bold.woff") format("woff");font-weight:700 900;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("assets/fonts/InstrumentSans-Regular.woff") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("assets/fonts/InstrumentSans-Bold.woff") format("woff");font-weight:600 800;font-display:swap}
+:root{--ink-950:#040816;--ink-900:#071029;--ink-800:#0f1f4a;--ink-700:#17306b;--court:#1648d8;--led:#43c1ff;--gold:#f6c23a;--text:#eef3ff;--muted:#a9b7d9;--warn-bg:#3a2a0d;--warn-line:#d39b2a;
+--display:"Big Shoulders","Bahnschrift","Arial Narrow",Impact,sans-serif;--body:"Instrument Sans","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 500px at 50% -120px,#13276a 0,var(--ink-950) 70%);background-color:var(--ink-950);color:var(--text);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+a{color:var(--led)}a:hover{color:#fff}
+.wrap{max-width:46rem;margin:0 auto;padding:0 20px}
+header.top{border-bottom:1px solid #ffffff1f;background:#040816cc}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+header.top img{height:44px;width:auto;display:block}
+.lang a{display:inline-block;padding:6px 14px;border:1px solid #ffffff40;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+h1,h2{font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.01em;line-height:1.05;margin:0}
+h1{font-size:clamp(2.1rem,7vw,3.2rem);margin:36px 0 8px}
+h2{font-size:1.5rem;margin:40px 0 10px;color:var(--gold)}
+h3{font-size:1.05rem;margin:26px 0 4px;color:#fff}
+.sub{color:var(--muted);margin:0 0 20px}
+.card{background:#0f1f4a99;border:1px solid #ffffff22;border-radius:14px;padding:18px 20px;margin:20px 0}
+.meta{color:var(--muted);font-size:.92rem}
+nav.toc ul{margin:6px 0 0;padding-left:1.1rem}
+.draft{background:var(--warn-bg);border:2px solid var(--warn-line);border-radius:10px;padding:10px 14px;margin:16px 0;font-weight:700}
+.doc p{margin:.55rem 0}
+footer{border-top:1px solid #ffffff1f;margin-top:56px;padding:22px 0 40px;color:var(--muted);font-size:.9rem}
+@media (max-width:520px){body{font-size:16px}.wrap{padding:0 16px}}
+@media print{body{background:#fff;color:#000}a{color:#000}header.top,.lang,.draft{display:none}h2{color:#000}}
